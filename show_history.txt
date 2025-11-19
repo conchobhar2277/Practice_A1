@@ -1,0 +1,500 @@
+   17  git pull
+   18  make week2
+   19  make
+   20  make
+   21  make week2
+   22  make week2
+   23  make
+   24  git pull
+   25  make week2
+   26  git pull
+   27  git merge
+   28  git commit -m 
+   29  git commit -m "problems"
+   30  git pull
+   31  git push
+   32  git merge
+   33  git add .
+   34  git commit
+   35  git merge
+   36  git push
+   37  git pull
+   38  git merge
+   39  git add .
+   40  git pull
+   41  git merge
+   42  git commit
+   43  git add .
+   44  git commit -m "WORK"
+   45  git merge
+   46  make
+   47  git merge
+   48  git add/rm .gdb_history
+   49  git add .
+   50  git pull
+   51  git merge
+   52  git commit
+   53  git commit -m "blah"
+   54  git pull
+   55  git pull
+   56  git merge
+   57  make clean
+   58  make week2
+   59  bin/se-ref-wk2 -i testcases/basics/add -v 2 -c out_ref
+   60  make week2
+   61  bin/se-wk2 -i testcases/basics/add -v 2 -c out_ref
+   62  ./se testcases/basics/add -c my_checkpoint.txt
+   63  ./bin/se testcases/basics/add -c my_checkpoint.txt
+   64  ./bin/se -i testcases/basics/add -c my_checkpoint.txt
+   65  bin/se -i testcases/basics/add -c my_checkpoint.txt.t
+   66  bin/se-ref -i testcases/basics/add -c my_checkpoint.txt.ref
+   67  bin/se-ref -i testcases/basics/add -c ref_checkpoint.txt
+   68  bin/se-ref-wk2 -i testcases/basics/add -c ref_checkpoint.txt
+   69  git pull
+   70  git pull
+   71  make clean
+   72  make week2
+   73  bin/se -i testcases/basics/add -c my_checkpoint.txt2
+   74  run testcases/basics
+   75  bin/se-wk2 -i testcases/basics/add -v 3
+   76  make
+   77  make week2
+   78  bin/se -i testcases/basics/add -v 3
+   79  bin/se-ref -i testcases/basics/add -v 3
+   80  bin/se-ref-wk2 -i testcases/basics/add -v 3
+   81  git pull
+   82  git merge
+   83  bin/se -i testcases/basics/add -v 3
+   84  pull
+   85  git pull
+   86  git merge
+   87  git add .
+   88  git commit -m "yay"
+   89  git merge
+   90  git pull
+   91  git merge
+   92  git add .
+   93  git commit -m "try again"
+   94  git push
+   95  make clean
+   96  make week2
+   97  gdb ./bin/se
+   98  git pull
+   99  git merge
+  100  make week2
+  101  gdb ./bin/se
+  102  git pull
+  103  git merge
+  104  bin/se -i testcases/basics/add -v 3
+  105  bin/se-ref-wk2 -i testcases/basics/add -v 3
+  106  git pull
+  107  git merge
+  108  make week2
+  109  bin/se -i testcases/basics/add -v 3
+  110  bin/se -i testcases/basics/sub -v 3
+  111  bin/se-ref-wk2 -i testcases/basics/sub -v 3
+  112  bin/se-ref-wk2 -i testcases/basics/movz -v 3
+  113  bin/se -i testcases/basics/movz -v 3
+  114  bin/se-ref-wk2 -i testcases/basics/movk -v 3
+  115  bin/se -i testcases/basics/movk -v 3
+  116  git push
+  117  git pull
+  118  git pull
+  119  git merge
+  120  bin/se -i testcases/basics/movk -v 3
+  121  bin/se -i testcases/basics/movk -v 3
+  122  make week2
+  123  gdb ./bin/se
+  124  make week2
+  125  bin/se -i testcases/basics/movk -v 3
+  126  bin/se -i testcases/basics/movk -v 3
+  127  git add .
+  128  git commit "commented where bug could be"
+  129  git commit -m "commented where bug could be"
+  130  git push origin main
+  131  bin/se -i testcases/basics/movk -v 3
+  132  make week2
+  133  bin/se -i testcases/basics/movk -v 3
+  134  git pull
+  135  git merge
+  136  git add .
+  137  git commit -m "doing this for the vine"
+  138  git merge
+  139  git add .
+  140  git commit -m "vine pt2"
+  141  git merge
+  142  bin/se -i testcases/basics/movk -v 3
+  143  make week2
+  144  make week2
+  145  bin/se -i testcases/basics/movk -v 3
+  146  make week2
+  147  bin/se -i testcases/basics/movk -v 3
+  148  git add .
+  149  git commit -m "reg fix"
+  150  git push
+  151  make week2
+  152  git add .
+  153  git commit -m "second push"
+  154  make week2
+  155  bin/se -i testcases/basics/movk -v 3
+  156  make week2
+  157  gdb ./bin/se
+  158  make week2
+  159  run -i testcases/basics/movk -v 3
+  160  bin/se -i testcases/basics/movk -v 3
+  161  make week2
+  162  bin/se -i testcases/basics/movk -v 3
+  163  git add .
+  164  git commit -m "yippeeeee"
+  165  git push
+  166  git pull
+  167  bin/se -i testcases/basics/sub -v 3
+  168  bin/se -i testcases/basics/sub -v 3
+  169  bin/se-ref-wk2 -i testcases/basics/sub -v 3
+  170  git pull
+  171  git merge
+  172  make week2
+  173  bin/se -i testcases/basics/sub -v 3
+  174  git pull
+  175  git pull
+  176  git pull
+  177  make random week2
+  178  bin/test-se -w 2
+  179  make week2
+  180  bin/test-se -w 2
+  181  bin/se -i testcases/basics/sub -v 3
+  182  git pull
+  183  git merge
+  184  bin/test-se -w 2
+  185  make random week3
+  186  make random week2
+  187  bin/test-se -w 2
+  188  bin/se -i testcases/applications/hard/bin_search -v 3
+  189  bin/se-ref-wk2 -i testcases/applications/hard/bin_search -v 3
+  190  bin/se-ref-wk2 -i testcases/applications/hard/bin_search -v 3
+  191  bin/se-ref-wk2 -i testcases/applications/hard/iter_sum -v 3
+  192  bin/se-ref-wk2 -i testcases/applications/hazard/13factorial -v 3
+  193  bin/se-ref-wk2 -i testcases/ec_writeup/gemm_block -v 3
+  194  bin/se-ref-wk2 -i testcases/pc/fast/pc-6 -v 3
+  195  bin/se -i testcases/pc/fast/pc-6 -v 3
+  196  bin/se-ref-wk2 -i testcases/applications/hazard/13factorial -v 3
+  197  bin/se-ref-wk2 -i testcases/applications/hard/iter_sum -v 3
+  198  bin/se-ref-wk2 -i testcases/branch/hazard/bcond_cmn -v 3
+  199  bin/se -i testcases/branch/hazard/bcond_cmn -v 3
+  200  git pull
+  201  git add .
+  202  git commit -m "giggles"
+  203  git push
+  204  git pull
+  205  git pull
+  206  git push
+  207  git add .
+  208  git commit -m "work please"
+  209  git merge
+  210  git pull
+  211  git pull
+  212  bin/se-ref-wk2 -i testcases/branch/hazard/bcond_cmn -v 3
+  213  bin/se -i testcases/branch/hazard/bcond_cmn -v 3
+  214  make week2
+  215  bin/se-ref-wk2 -i testcases/branch/hazard/bcond_cmn -v 3
+  216  bin/se -i testcases/branch/hazard/bcond_cmn -v 3
+  217  bin/se -i testcases/branch/hazard/bcond_cmn -v 2
+  218  bin/se-ref-wk2 -i testcases/branch/hazard/bcond_cmn -v 2
+  219  git pull
+  220  bin/se-ref-wk2 -i testcases/branch/hazard/bl -v 2
+  221  bin/se -i testcases/branch/hazard/bl -v 2
+  222  make week2
+  223  bin/se -i testcases/branch/hazard/bl -v 2
+  224  make week2
+  225  bin/se -i testcases/branch/hazard/bl -v 2
+  226  make week2
+  227  git pull
+  228  make week2
+  229  make clean
+  230  make week2
+  231  bin/se -i testcases/alu/pipeminus/asr -v 2
+  232  bin/se-ref-wk2 -i testcases/alu/pipeminus/asr -v 2
+  233  make week2
+  234  bin/se -i testcases/alu/pipeminus/asr -v 2
+  235  bin/test-se -w2 -v 2
+  236  make clean
+  237  make week2
+  238  bin/se -i testcases/exceptions/pipeminus/stur -v 2
+  239  bin/se-ref-wk2 -i testcases/exceptions/pipeminus/stur -v 2
+  240  make week2
+  241  bin/test-se -w2 -v 2
+  242  bin/se-ref-wk2 -i testcases/branch/pipeminus/branch_taken -v 2
+  243  bin/se -i testcases/branch/pipeminus/branch_taken -v 2
+  244  bin/se-ref-wk2 -i testcases/exceptions/pipeminus/stur -v 2
+  245  bin/se -i testcases/exceptions/pipeminus/stur -v 2
+  246  git pull
+  247  git add .
+  248  git commit -m "blah"
+  249  git push
+  250  git pull
+  251  git merge
+  252  git push
+  253  git pull
+  254  git commit -m "yay"
+  255  git push
+  256  git pull
+  257  cd /u/connor77/se-lab-cs && bin/se -i testcases/exceptions/pipeminus/ldur -v 3 2>&1 | head -150
+  258  cd /u/connor77/se-lab-cs && bin/se -i testcases/exceptions/pipeminus/ldur -v 3 2>&1 | grep -A 50 "cycle 9:"
+  259  make week2
+  260  bin/test-se -w2 -v 2
+  261  cd /u/connor77/se-lab-cs && bin/test-se -w 2 -v 1 2>&1 | tail -50
+  262  make week2
+  263  bin/test-se -w2 -v 2
+  264  make week2
+  265  bin/test-se -w2 -v 2
+  266  git add .
+  267  git commit -m "blah"
+  268  git pull
+  269  git push
+  270  git push
+  271  git pull
+  272  git add .
+  273  git commit -m "yay"
+  274  git push
+  275  git pull
+  276  git merge
+  277  make week2
+  278  bin/test-se -w 2 -v 2
+  279  git pull
+  280  make week2
+  281  make week2
+  282  make clean
+  283  make week2
+  284  bin/test-se -w 2 -v 2
+  285  bin/se -i testcases/exceptions/pipeminus/ldur -v 2
+  286  bin/se-ref-wk2 -i testcases/exceptions/pipeminus/ldur -v 2
+  287  make clean
+  288  make week2
+  289  gdb ./bin/se
+  290  make
+  291  git pull
+  292  make clean
+  293  git commit -m "blah"
+  294  git merge
+  295  git add .
+  296  git commit -m "please stop this" 
+  297  git merge
+  298  make clean
+  299  make week2
+  300  bin/test-se -w 2 -v 2
+  301  make week2
+  302  bin/test-se -w 2 -v 2
+  303  make week2
+  304  bin/test-se -w 2 -v 2
+  305  bin/test-se -w 2 -v 2
+  306  make week2
+  307  bin/test-se -w 2 -v 2
+  308  make week2
+  309  bin/test-se -w 2 -v 2
+  310  make week2
+  311  bin/test-se -w 2 -v 2
+  312  make week2
+  313  bin/test-se -w 2 -v 2
+  314  make week2
+  315  bin/test-se -w 2 -v 
+  316  bin/test-se -w 2 -v 
+  317  bin/test-se -w 2 -v 2
+  318  make week2
+  319  bin/test-se -w 2 -v 2
+  320  bin/se -i testcases/branch/pipeminus/bl_ret -v 2
+  321  bin/se-ret-wk2 -i testcases/branch/pipeminus/bl_ret -v 2
+  322  bin/se-ref-wk2 -i testcases/branch/pipeminus/bl_ret -v 2
+  323  bin/test-se -w 2 -v 2
+  324  bin/se-ref-wk2 -i testcases/mem/pipeminus/adrp -v 2
+  325  bin/se -i testcases/mem/pipeminus/adrp -v 2
+  326  bin/se -i testcases/exceptions/pipeminus/ldur -v 2
+  327  bin/se-ref-wk2 -i testcases/exceptions/pipeminus/ldur -v 2
+  328  make week2
+  329  bin/test-se -w 2 -v 2
+  330  make week2
+  331  bin/test-se -w 2 -v 2
+  332  make week2
+  333  bin/test-se -w 2 -v 2
+  334  make week2
+  335  bin/test-se -w 2 -v 2
+  336  git pull
+  337  git pull
+  338  git pull
+  339  git add .
+  340  git commit -m "something"
+  341  git pull
+  342  git merge
+  343  make week2
+  344  bin/test-se -w 2 -v 2
+  345  bin/se-ref-wk2 -i testcases/exceptions/pipeminus/ldur -v 2
+  346  bin/se -i testcases/exceptions/pipeminus/ldur -v 2
+  347  make week2
+  348  bin/test-se -w 2 -v 2
+  349  git add .
+  350  git commit -m "I curse this assignment and anything related to it #ShrutiThaGOAT"
+  351  git push
+  352  git add .
+  353  git commit -m "need to look more at lecture :|"
+  354  git push
+  355  mkdir demoG
+  356  cd demoG
+  357  git clone git@github.com:conchobhar2277/PRACTICE_G.git
+  358  git remote -v
+  359  make trike
+  360  chmod +x ref_order
+  361  bin/orderlogs -f testcases/all_new
+  362  make stegosaurus
+  363  make spinosaurus
+  364  make trike
+  365  gdb ./bin/orderlogs
+  366  make trex
+  367  make stego
+  368  make spinosaurus
+  369  make trike
+  370  gdb ./bin/orderlogs
+  371  make trex
+  372  make stego
+  373  make spinosaurus
+  374  make trike
+  375  gdb ./bin/orderlogs
+  376  make trex
+  377  make stego
+  378  make spinosaurus
+  379  make trike
+  380  gdb ./bin/orderlogs
+  381  make trex
+  382  make stego
+  383  make spinosaurus
+  384  make trike
+  385  gdb ./bin/orderlogs
+  386  make trex
+  387  make trike
+  388  make stego
+  389  make trike
+  390  gdb ./bin/orderlogs
+  391  make spinosaurus
+  392  make trike
+  393  gdb ./bin/orderlogs
+  394  make trex
+  395  make stego
+  396  make spinosaurus
+  397  make trike
+  398  gdb ./bin/orderlogs
+  399  make trike
+  400  gdb ./bin/orderlogs
+  401  make trex
+  402  make stego
+  403  make trex
+  404  make stego
+  405  make spinosaurus
+  406  make trike
+  407  gdb ./bin/orderlogs
+  408  make trex
+  409  make stego
+  410  history > shell_logs.txt
+  411  git add .
+  412  git commit -m "yippeeee"
+  413  git push
+  414  mkdir demoA1
+  415  cd demoA1
+  416  git clone git@github.com:conchobhar2277/Practice_A1.git
+  417  make 
+  418  make comp
+  419  chmod +x
+  420  bin/a.out testcases/ref.out
+  421  bin/a.out -t testcases/ref.out
+  422  make clean
+  423  make debug
+  424  gdb ./bin/ref.out
+  425  gdb ./bin/a.out
+  426  make comp
+  427  make clean
+  428  make debug
+  429  gdb ./bin/a.out
+  430  make 
+  431  make comp
+  432  make
+  433  make comp
+  434  make clean
+  435  make debug
+  436  gdb ./bin/a.out
+  437  make
+  438  make comp
+  439  gdb ./bin/a.out
+  440  make
+  441  make como
+  442  make comp
+  443  make
+  444  make comp
+  445  make
+  446  make
+  447  make comp
+  448  make clean
+  449  make
+  450  make comp
+  451  git add .
+  452  git pull
+  453  git commit -m "hazard"
+  454  git push
+  455  git add .
+  456  git commit -m "comments"
+  457  git push
+  458  git pull
+  459  git add .
+  460  git commit -m "Almsot there?"
+  461  git push
+  462  make comp
+  463  make clean
+  464  make debug
+  465  gdb ./bin/a.out
+  466  make 
+  467  make comp
+  468  make clean
+  469  make debu
+  470  make debug
+  471  gdb ./bin/a.out
+  472  make 
+  473  make comp
+  474  make
+  475  make comp
+  476  mkdir demoA2
+  477  git clone git@github.com:conchobhar2277/Practice_A2.git
+  478  git clone git@github.com:conchobhar2277/Practice_A2.git
+  479  cd ..
+  480  pwd
+  481  mkdir demoA2_NEW
+  482  mkdir demoA@3
+  483  chmod +x ref_sb
+  484  bin/sb testcases/catdel.trace
+  485  bin/sb -i  testcases/catdel.trace
+  486  make subway
+  487  bin/sb testcases/catdel.trace
+  488  bin/sb -i  testcases/catdel.trace
+  489  make cheba
+  490  make sammy
+  491  make sammy
+  492  make snarfs
+  493  make potbelly
+  494  gdb bin/sb
+  495  make subway
+  496  make cheba
+  497  history > show_history.txt
+  498  git add .
+  499  git commit -m "yay"
+  500  git push
+  501  make
+  502  make comp
+  503  make ref.put
+  504  make ref.out
+  505  make clean
+  506  make
+  507  make comp
+  508  make bin
+  509  make
+  510  make comp
+  511  chmod +x ref.out
+  512  make
+  513  make comp
+  514  make
+  515  make comp
+  516  history > show_history.txt

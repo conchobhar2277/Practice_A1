@@ -71,9 +71,13 @@ static bool print_and_free_list(struct grind_elem* head) {
     }
     while (itr != NULL) {
         printf("Uh Oh! %ld Bytes Leaked From Line: %d\n", itr->size, itr->index);
+        
+        struct grind_elem* to_ = itr->next;
         free_grind_elem(&itr);
-        itr = itr->next;
+        
+        itr = to_;
     }
+    
     return true;
 }
 
